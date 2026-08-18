@@ -1,2 +1,2 @@
-
+getgenv().SCRIPT_KEY = "8117b063-00ff-45f7-bb39-a6802d45d1a0"
 loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/c1b70231a8efa042c8643768b0005decde9728fc7d443f973bfac45582151a62/download"))()
